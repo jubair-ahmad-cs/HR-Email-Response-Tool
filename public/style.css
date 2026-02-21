@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+.box {
+    width: 400px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+.status {
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px 12px;
+}
+
+.preview {
+    margin-top: 15px;
+    white-space: pre-line;
+    background: #fafafa;
+    padding: 10px;
+}
+
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+}
